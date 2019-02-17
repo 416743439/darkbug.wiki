@@ -3,6 +3,7 @@
 
 ### **go:**
 内存分配 https://www.jianshu.com/p/34984105175c
+channel https://www.jianshu.com/p/24ede9e90490
 
 ### **c++**
 printf https://blog.csdn.net/friendbkf/article/details/45875687
