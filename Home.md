@@ -18,3 +18,8 @@ https://www.jianshu.com/p/24ede9e90490
 printf ：
 
 https://blog.csdn.net/friendbkf/article/details/45875687
+
+### **其他**
+false sharing:
+
+https://www.cnblogs.com/cyfonly/p/5800758.html
