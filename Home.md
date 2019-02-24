@@ -19,6 +19,9 @@ printf ：
 
 https://blog.csdn.net/friendbkf/article/details/45875687
 
+C++ Volatile关键字
+https://www.cnblogs.com/god-of-death/p/7852394.html
+
 ### **其他**
 false sharing:
 
