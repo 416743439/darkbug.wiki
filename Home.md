@@ -27,6 +27,11 @@ effective modern c++
 
 https://www.cnblogs.com/boydfd/category/753605.html
 
+### **数据结构**
+从B树、B+树、B*树谈到R 树
+
+https://blog.csdn.net/v_july_v/article/details/6530142
+
 ### **其他**
 false sharing:
 
