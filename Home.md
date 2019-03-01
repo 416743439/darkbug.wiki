@@ -23,6 +23,10 @@ Volatile关键字
 
 https://www.cnblogs.com/god-of-death/p/7852394.html
 
+effective modern c++ 
+
+https://www.cnblogs.com/boydfd/category/753605.html
+
 ### **其他**
 false sharing:
 
