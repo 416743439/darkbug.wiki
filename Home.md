@@ -36,3 +36,7 @@ https://blog.csdn.net/v_july_v/article/details/6530142
 false sharing:
 
 https://www.cnblogs.com/cyfonly/p/5800758.html
+
+内存优化总结:ptmalloc、tcmalloc和jemalloc:
+
+https://blog.csdn.net/junlon2006/article/details/77854898
